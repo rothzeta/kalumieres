@@ -106,6 +106,12 @@ export default defineNuxtConfig({
 
   modules: ['@nuxt/eslint', '@nuxtjs/sitemap'],
 
+  nitro: {
+    output: {
+      publicDir: '.output/public',
+    },
+  },
+
   vite: {
     css: {
       preprocessorOptions: {
