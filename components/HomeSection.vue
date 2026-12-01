@@ -7,15 +7,15 @@
       <h1 class="fw-bolder home-title">Bienvenue !</h1>
       <div class="d-flex align-items-center flex-column flex-md-row home-section">
         <div class="home-logo-container">
-          <img 
-            src="~/assets/img/ka-lumieres-lampe-only.png" 
-            class="img-fluid d-none d-lg-block home-logo" 
-            alt="Ka Lumières logo"
+          <img
+            src="~/assets/img/ka-lumieres-lampe-only.png"
+            class="img-fluid d-none d-lg-block home-logo"
+            alt="Logo Ka Lumières"
           >
         </div>
-        <h3 class="home-text p-lg-3">
+        <p class="home-text lead p-lg-3 mb-0">
           Basée à Paris, l’entreprise Ka Lumières est le prestataire idéal pour assurer votre présence numérique en toute conformité.
-        </h3>
+        </p>
       </div>
     </div>
   </section>
@@ -38,7 +38,7 @@ section#home::before {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0, 0, 0, 0.55);
   z-index: 1;
 }
 
