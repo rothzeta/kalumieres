@@ -2,10 +2,8 @@
 @import "bootstrap/scss/functions";
 
 // 2. Include default variable overrides
-$font-family-sans-serif: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-$headings-font-family: 'Merriweather', Georgia, serif;
-$font-size-base: 1.0625rem;
-$line-height-base: 1.6;
+$font-family-sans-serif: 'Dancing Script', sans-serif;
+$font-size-base: 1.5rem;
 
 // 3. Include remainder of required Bootstrap stylesheets
 @import "bootstrap/scss/variables";

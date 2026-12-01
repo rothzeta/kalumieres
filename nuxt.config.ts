@@ -95,12 +95,9 @@ export default defineNuxtConfig({
   },
 
   css: [
-    '@fontsource/inter/400.css',
-    '@fontsource/inter/500.css',
-    '@fontsource/inter/600.css',
-    '@fontsource/inter/700.css',
-    '@fontsource/merriweather/400.css',
-    '@fontsource/merriweather/700.css',
+    '@fontsource/dancing-script/400.css',
+    '@fontsource/dancing-script/500.css',
+    '@fontsource/dancing-script/700.css',
     '@/assets/sass/app.scss',
   ],
 
