@@ -5,7 +5,6 @@
       <stop offset="1" stop-color="#b8975a"/>
     </linearGradient>
   </defs>
-  <rect width="200" height="200" fill="#edeee9"/>
   <!-- document -->
   <path d="M52 34 h70 l26 26 v98 a8 8 0 0 1 -8 8 h-88 a8 8 0 0 1 -8 -8 v-116 a8 8 0 0 1 8 -8 z" fill="#f8f5ec" stroke="#1d1d1b" stroke-width="7" stroke-linejoin="round"/>
   <path d="M122 34 v20 a6 6 0 0 0 6 6 h20" fill="none" stroke="#1d1d1b" stroke-width="7" stroke-linejoin="round"/>

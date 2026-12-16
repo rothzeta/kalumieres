@@ -58,11 +58,11 @@
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 import logoLegal from '~/assets/logo/ka-lumieres-logo-legal.svg'
-import logoWebsite from '~/assets/logo/ka-lumieres-logo-1.webp'
-import logoContracts from '~/assets/logo/ka-lumieres-logo-2.webp'
-import logoCompliance from '~/assets/logo/ka-lumieres-logo-3.webp'
-import logoAdmin from '~/assets/logo/ka-lumieres-logo-4.webp'
-import logoWriting from '~/assets/logo/ka-lumieres-logo-5.webp'
+import logoWebsite from '~/assets/logo/ka-lumieres-logo-website.svg'
+import logoContracts from '~/assets/logo/ka-lumieres-logo-contracts.svg'
+import logoCompliance from '~/assets/logo/ka-lumieres-logo-compliance.svg'
+import logoAdmin from '~/assets/logo/ka-lumieres-logo-admin.svg'
+import logoWriting from '~/assets/logo/ka-lumieres-logo-writing.svg'
 
 interface ServiceItem {
   id: string

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Contrats électroniques ou papiers">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3cf9b"/>
+      <stop offset="1" stop-color="#b8975a"/>
+    </linearGradient>
+  </defs>
+  <!-- back page -->
+  <path d="M70 26 h66 a8 8 0 0 1 8 8 v100" fill="none" stroke="#1d1d1b" stroke-width="6" stroke-linecap="round"/>
+  <!-- front page -->
+  <rect x="48" y="40" width="84" height="122" rx="8" fill="#f8f5ec" stroke="#1d1d1b" stroke-width="7"/>
+  <g stroke="#1d1d1b" stroke-width="5.5" stroke-linecap="round">
+    <line x1="62" y1="62" x2="118" y2="62"/><line x1="62" y1="78" x2="118" y2="78"/><line x1="62" y1="94" x2="104" y2="94"/>
+  </g>
+  <!-- signature -->
+  <path d="M62 136 c6 -14 12 -14 12 -4 s8 6 14 -6 s8 10 16 2" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="62" y1="146" x2="118" y2="146" stroke="#1d1d1b" stroke-width="3" stroke-dasharray="4 4"/>
+  <!-- pen -->
+  <g transform="rotate(40 150 110)">
+    <rect x="140" y="52" width="20" height="80" rx="5" fill="url(#gold)" stroke="#1d1d1b" stroke-width="6"/>
+    <rect x="140" y="52" width="20" height="16" rx="5" fill="#1d1d1b"/>
+    <path d="M140 132 l10 22 l10 -22 z" fill="#f8f5ec" stroke="#1d1d1b" stroke-width="6" stroke-linejoin="round"/>
+    <circle cx="150" cy="150" r="2.5" fill="#1d1d1b"/>
+  </g>
+  <path transform="translate(30 46) scale(0.8)" d="M0 -9 l2.5 6.5 6.5 2.5 -6.5 2.5 -2.5 6.5 -2.5 -6.5 -6.5 -2.5 6.5 -2.5 z" fill="#1d1d1b"/><path transform="translate(176 36) scale(1)" d="M0 -9 l2.5 6.5 6.5 2.5 -6.5 2.5 -2.5 6.5 -2.5 -6.5 -6.5 -2.5 6.5 -2.5 z" fill="#1d1d1b"/>
+  <circle cx="34" cy="158" r="3.5" fill="url(#gold)"/>
+</svg>
