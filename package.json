@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@fontsource/dancing-script": "^5.1.0",
-    "@fontsource/delius": "^5.3.1",
+    "@fontsource/handlee": "^5.3.1",
     "bootstrap": "^5.3.3"
   },
   "devDependencies": {
