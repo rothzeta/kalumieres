@@ -122,6 +122,11 @@ section:nth-of-type(even) {
   background-color: var(--light-gray);
 }
 
+/* The contact section's position changed with the About merge: keep its heading dark. */
+section#contact h2 {
+  color: var(--text-dark);
+}
+
 /* Section Content */
 .container {
   max-width: 960px;
