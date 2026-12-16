@@ -47,3 +47,14 @@
     </div>
   </section>
 </template>
+
+<style scoped>
+section#contact {
+  background: var(--brand-gold) url('~/assets/img/ka-lumieres-contact-bg.jpg') no-repeat center center;
+  background-size: cover;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+</style>
