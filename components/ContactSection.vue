@@ -1,7 +1,7 @@
 <template>
   <section id="contact" class="contact">
     <h2 class="px-3 mb-5">Contact</h2>
-    <div class="d-flex flex-sm-row flex-column justify-content-center gap-3 mb-3">
+    <div class="contact-links d-flex flex-sm-row flex-column justify-content-center gap-3 mb-3">
       <a
         class="hstack align-self-center mx-3 text-decoration-none text-dark fw-semibold"
         href="https://instagram.com/kalumieres"
@@ -50,11 +50,41 @@
 
 <style scoped>
 section#contact {
+  position: relative;
   background: var(--brand-gold) url('~/assets/img/ka-lumieres-contact-bg.jpg') no-repeat center center;
   background-size: cover;
   min-height: 300px;
   display: flex;
   flex-direction: column;
   justify-content: center;
+}
+
+/* Dark overlay to tone down the bright background and tie it to the brand */
+section#contact::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+section#contact > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Explicit colours: light text on the dark overlay. */
+section#contact h2 {
+  color: #fff;
+}
+
+section#contact .contact-links a {
+  color: #fff !important;
+  transition: color 0.2s ease;
+}
+
+section#contact .contact-links a:hover,
+section#contact .contact-links a:focus-visible {
+  color: var(--brand-gold) !important;
 }
 </style>
