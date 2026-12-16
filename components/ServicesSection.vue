@@ -4,11 +4,11 @@
       <h2 class="mb-5">Nos services</h2>
       <div class="col-12 row gap-2 row-cols-1 row-cols-md-3 row-cols-lg-1 m-0">
         <ServiceCard
-          v-for="service in services"
+          v-for="(service, index) in services"
           :key="service.id"
           :link="service.id"
           :title="service.title"
-          :reversed="service.reversed"
+          :reversed="index % 2 === 1"
           class="text-center"
         >
           <template #image>
@@ -36,6 +36,7 @@
 </template>
 
 <script setup lang="ts">
+import logoLegal from '~/assets/logo/ka-lumieres-logo-legal.svg'
 import logoWebsite from '~/assets/logo/ka-lumieres-logo-1.webp'
 import logoContracts from '~/assets/logo/ka-lumieres-logo-2.webp'
 import logoCompliance from '~/assets/logo/ka-lumieres-logo-3.webp'
@@ -47,11 +48,22 @@ interface ServiceItem {
   title: string
   image: string
   imageAlt: string
-  reversed?: boolean
   items: string[]
 }
 
 const services: ServiceItem[] = [
+  {
+    id: 'legal-services',
+    title: 'Prestations juridiques',
+    image: logoLegal,
+    imageAlt: 'Illustration des prestations juridiques et de la protection des données',
+    items: [
+      'Juriste / Délégué à la protection des données (DPO) externe',
+      'Représentant du responsable du traitement de données personnelles',
+      'Audits de conformité',
+      'Sessions de sensibilisation et formation',
+    ],
+  },
   {
     id: 'website-services',
     title: 'Services complets pour sites web',
@@ -69,7 +81,6 @@ const services: ServiceItem[] = [
     title: 'Contrats électroniques ou papiers',
     image: logoContracts,
     imageAlt: 'Illustration des contrats électroniques et papiers',
-    reversed: true,
     items: [
       'Fourniture de modèles de contrats (templates) adaptés à votre activité',
       'Revue de contrats (partenaires, prestataires, clients…)',
@@ -91,7 +102,6 @@ const services: ServiceItem[] = [
     title: 'Formalités administratives de l’entreprise',
     image: logoAdmin,
     imageAlt: 'Illustration des formalités administratives',
-    reversed: true,
     items: [
       'Dépôt de marque',
       'Création d’entreprise',

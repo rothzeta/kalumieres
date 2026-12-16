@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Prestations juridiques">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3cf9b"/>
+      <stop offset="1" stop-color="#b8975a"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#edeee9"/>
+  <!-- document -->
+  <path d="M52 34 h70 l26 26 v98 a8 8 0 0 1 -8 8 h-88 a8 8 0 0 1 -8 -8 v-116 a8 8 0 0 1 8 -8 z" fill="#f8f5ec" stroke="#1d1d1b" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M122 34 v20 a6 6 0 0 0 6 6 h20" fill="none" stroke="#1d1d1b" stroke-width="7" stroke-linejoin="round"/>
+  <!-- section sign -->
+  <text x="78" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="bold" fill="url(#gold)" stroke="#1d1d1b" stroke-width="1.2" text-anchor="middle">§</text>
+  <!-- text lines -->
+  <g stroke="#1d1d1b" stroke-width="6" stroke-linecap="round">
+    <line x1="100" y1="72" x2="128" y2="72"/>
+    <line x1="62" y1="104" x2="128" y2="104"/>
+    <line x1="62" y1="122" x2="110" y2="122"/>
+    <line x1="62" y1="140" x2="96" y2="140"/>
+  </g>
+  <!-- shield badge with padlock -->
+  <path d="M142 112 l30 11 v20 c0 20 -13 33 -30 40 c-17 -7 -30 -20 -30 -40 v-20 z" fill="#1d1d1b" stroke="#1d1d1b" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M142 119 l23 8.5 v15.5 c0 15.5 -10 25.5 -23 31 c-13 -5.5 -23 -15.5 -23 -31 v-15.5 z" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M133 142 v-6 a9 9 0 0 1 18 0 v6" fill="none" stroke="url(#gold)" stroke-width="4.5"/>
+  <rect x="128" y="141" width="28" height="21" rx="3.5" fill="url(#gold)"/>
+  <circle cx="142" cy="149.5" r="3" fill="#1d1d1b"/>
+  <rect x="140.6" y="150" width="2.8" height="7" rx="1.2" fill="#1d1d1b"/>
+  <!-- sparkles -->
+  <g fill="#1d1d1b">
+    <path d="M168 40 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5 z"/>
+    <path d="M30 70 l1.8 5 5 1.8 -5 1.8 -1.8 5 -1.8 -5 -5 -1.8 5 -1.8 z"/>
+    <circle cx="170" cy="80" r="3.5" fill="url(#gold)"/>
+    <circle cx="32" cy="150" r="3" />
+  </g>
+</svg>

@@ -14,7 +14,7 @@
           >
         </div>
         <p class="home-text lead p-lg-3 mb-0">
-          Basée à Paris, l’entreprise Ka Lumières est le prestataire idéal pour assurer votre présence numérique en toute conformité.
+          Basée à Paris et à Kinshasa, l’entreprise Ka Lumières est le prestataire idéal pour assurer votre présence numérique en toute conformité.
         </p>
       </div>
     </div>
