@@ -13,9 +13,16 @@
             alt="Logo Ka Lumières"
           >
         </div>
-        <p class="home-text lead p-lg-3 mb-0">
-          Basée à Paris et à Kinshasa, l’entreprise Ka Lumières est le prestataire idéal pour assurer votre présence numérique en toute conformité.
-        </p>
+        <div class="home-copy p-lg-3">
+          <p class="home-text lead mb-0">
+            Basée à Paris et à Kinshasa, l’entreprise Ka Lumières est le prestataire idéal pour assurer votre présence numérique en toute conformité.
+          </p>
+          <!-- Calls to action: desktop/tablet only -->
+          <div class="home-cta d-none d-md-flex justify-content-center gap-3 mt-4">
+            <a href="#services" class="cta cta-primary">Nos services</a>
+            <a href="#contact" class="cta cta-secondary">Nous contacter</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -52,6 +59,60 @@ section#home::before {
 .consent-wrapper {
   position: relative;
   z-index: 3;
+}
+
+/* Desktop: move the cookie notice to the bottom of the banner */
+@media (min-width: 768px) {
+  .consent-wrapper {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  .home-content {
+    padding-bottom: 90px;
+  }
+}
+
+section#home .cta {
+  display: inline-block;
+  padding: 0.7rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+section#home .cta-primary {
+  background-color: var(--brand-gold);
+  border: 2px solid var(--brand-gold);
+  color: var(--text-dark);
+}
+
+section#home .cta-primary:hover,
+section#home .cta-primary:focus-visible {
+  background-color: #f0a42c;
+  border-color: #f0a42c;
+}
+
+section#home .cta-secondary {
+  background-color: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+section#home .cta-secondary:hover,
+section#home .cta-secondary:focus-visible {
+  background-color: #fff;
+  color: var(--text-dark);
+}
+
+section#home .cta:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
 }
 
 .home-title {
