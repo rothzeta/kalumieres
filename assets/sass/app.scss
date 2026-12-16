@@ -2,8 +2,14 @@
 @import "bootstrap/scss/functions";
 
 // 2. Include default variable overrides
-$font-family-sans-serif: 'Dancing Script', sans-serif;
-$font-size-base: 1.5rem;
+// Readable sans-serif for body text; the script font is kept for headings only.
+$font-family-sans-serif: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.65;
+$headings-font-family: 'Dancing Script', cursive;
+$headings-font-weight: 700;
+$lead-font-size: 1.3rem;
+$lead-font-weight: 400;
 
 // 3. Include remainder of required Bootstrap stylesheets
 @import "bootstrap/scss/variables";
@@ -84,8 +90,8 @@ section {
     border: none;
     padding: 10px 20px;
     border-radius: 5px;
-    font-size: 18px;
-    font-weight: bold;
+    font-size: 1rem;
+    font-weight: 600;
     cursor: pointer;
 
     &:hover {
@@ -95,7 +101,7 @@ section {
 
   h2 {
     color: var(--brand-gold-text);
-    font-size: 2rem;
+    font-size: 2.5rem;
     font-weight: 700;
     text-align: center;
     margin: 1rem 0;

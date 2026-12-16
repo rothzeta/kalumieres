@@ -55,8 +55,9 @@ nav li {
 nav a {
   color: #333;
   text-decoration: none;
-  font-size: 18px;
-  font-weight: bold;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
 }
 
