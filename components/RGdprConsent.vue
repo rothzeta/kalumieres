@@ -16,4 +16,16 @@
 .bg-dark {
   --bs-bg-opacity: 0.65;
 }
+
+/* Mobile: keep the notice on a single line, scaling the text with the screen width */
+@media (max-width: 767.98px) {
+  .alert {
+    padding: 0.6rem 0.25rem;
+  }
+
+  .smaller {
+    font-size: min(0.8rem, calc((100vw - 2.5rem) / 29.5));
+    white-space: nowrap;
+  }
+}
 </style>
