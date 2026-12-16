@@ -95,7 +95,7 @@ export default defineNuxtConfig({
   },
 
   css: [
-    '@fontsource-variable/inter/index.css',
+    '@fontsource/delius/index.css',
     '@fontsource/dancing-script/400.css',
     '@fontsource/dancing-script/500.css',
     '@fontsource/dancing-script/700.css',
