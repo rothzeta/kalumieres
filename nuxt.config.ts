@@ -14,7 +14,7 @@ const structuredData = {
   email: 'mailto:contact@kalumieres.fr',
   founder: {
     '@type': 'Person',
-    name: 'Jocelyne Ka',
+    name: 'Jocelyne Kalume',
   },
   address: {
     '@type': 'PostalAddress',
