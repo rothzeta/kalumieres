@@ -7,10 +7,10 @@
     </div>
     <nav aria-label="Navigation principale">
       <ul class="mb-0 p-0">
-        <li class="d-none d-md-block"><a href="#home">Accueil</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">À&nbsp;propos</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li class="d-none d-md-block"><a href="/#home">Accueil</a></li>
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/#about">À&nbsp;propos</a></li>
+        <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
   </header>

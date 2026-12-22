@@ -2,14 +2,9 @@
   <footer class="site-footer w-100 py-3">
     <LogoSection class="d-flex d-lg-none justify-content-center" />
     <div class="conditions-wrapper container d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
-      <a
-        class="text-center"
-        href="/pdf/mentions-legales-ka-lumieres.pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+      <NuxtLink class="text-center" to="/mentions-legales">
         Mentions légales
-      </a>
+      </NuxtLink>
       <span class="text-center mb-0">© Ka Lumières</span>
     </div>
   </footer>
