@@ -38,12 +38,7 @@
       Le présent site n’utilise que des cookies nécessaires à son bon fonctionnement et ne
       nécessitant pas de choix du visiteur. Aucun traitement de données à caractère
       personnel n’est réalisé sur ce site.
-    </p>
-
-    <p class="legal-pdf mt-5 mb-0">
-      <a href="/pdf/mentions-legales-ka-lumieres.pdf" download>Télécharger la version PDF</a>
-    </p>
-  </article>
+    </p>  </article>
 </template>
 
 <script setup lang="ts">
